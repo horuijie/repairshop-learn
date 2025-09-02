@@ -1,0 +1,14 @@
+import { Children } from "react"
+
+
+export default async function RSLayout({
+    children,
+}: {
+    children: React.ReactNode
+}) {
+    return (
+        <div className="animate-appear">
+            {children}
+        </div>
+    )
+}
